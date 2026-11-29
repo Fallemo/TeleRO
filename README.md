@@ -26,6 +26,14 @@ Get the latest `TeleRO-vX.Y.zip` from the [Releases](../../releases/latest) page
 - Optional check that hides channels that no longer work.
 - **Updates from inside the app**: when a new release appears here, a banner offers to install it (downloads `TeleRO.exe`, verifies its SHA-256, replaces the old file and restarts). Nothing is installed without your click, and the automatic check can be turned off.
 
+## Screenshots
+
+![Romanian channels with categories and favorites](screenshots/main.png)
+
+![News and sports from Europe, filtered by country](screenshots/europe.png)
+
+![Recording settings](screenshots/recording.png)
+
 ## About the content
 
 TeleRO does not host, store or redistribute any video. It shows public channel lists maintained by the community project [iptv-org](https://github.com/iptv-org/iptv) and plays the streams straight from the broadcasters. Availability depends on the broadcaster and on your country: some channels are geo-blocked or offline. All channels and logos belong to their respective owners. TeleRO is not affiliated with any broadcaster or with iptv-org.
