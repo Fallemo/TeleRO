@@ -24,7 +24,7 @@ Get the latest `TeleRO-vX.Y.zip` from the [Releases](../../releases/latest) page
 - **Recording** (button or `R`): saves the current channel to an `.mkv` file with `ffmpeg`, without re-encoding. You choose the folder; ffmpeg is not included (the app finds it next to `TeleRO.exe`, in PATH or in the usual places).
 - Remembers your window position and size, volume and last channel.
 - Optional check that hides channels that no longer work.
-- **Unofficial channels are hidden by default.** Some entries in the public lists are unofficial restreams of paid channels that go through a site antivirus software flags as unwanted. An optional switch in *About* shows them (marked with a warning), at your own risk.
+- **Unofficial channels are hidden by default.** Some entries in the public lists are unofficial restreams of paid channels that go through a site antivirus software flags as unwanted. An optional switch in *Settings* shows them (marked with a warning), at your own risk.
 - **Updates from inside the app**: when a new release appears here, a banner offers to install it (downloads `TeleRO.exe`, verifies its SHA-256, replaces the old file and restarts). Nothing is installed without your click, and the automatic check can be turned off.
 
 ## Screenshots
@@ -45,7 +45,8 @@ The executable is not code-signed, it runs a small local server and it finds its
 
 ## Version history
 
-- **1.12** Unofficial channels (restreams through rundle.tv, about 50 in Romania) are hidden by default; an optional, confirmed switch in About shows them again, marked "⚠ neoficial". Favorites and recent items of those channels are kept while the switch is off.
+- **1.12.1** A separate Settings window (general, channels, updates, recording); About keeps only the version, the changelog and the shortcuts.
+- **1.12** Unofficial channels (restreams through rundle.tv, about 50 in Romania) are hidden by default; an optional, confirmed switch (in Settings since 1.12.1) shows them again, marked "⚠ neoficial". Favorites and recent items of those channels are kept while the switch is off.
 - **1.11** Update from inside the app (banner, SHA-256 check, replaces the exe and restarts; only on your click). The Edge "Translate page" bubble no longer appears.
 - **1.10** Recording to `.mkv` through ffmpeg (button or `R`), with a folder setting and an optional automatic stop.
 - **1.9.1** The Boom TV channel was removed: its domain is blocked as dangerous by some antivirus software. The app no longer contacts radioboom.ro or tvboom.ro, and the channel is also removed from Favorites and Recent.
