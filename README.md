@@ -24,7 +24,9 @@ Get the latest `TeleRO-vX.Y.zip` from the [Releases](../../releases/latest) page
 - **Recording** (button or `R`): saves the current channel to an `.mkv` file with `ffmpeg`, without re-encoding. You choose the folder; ffmpeg is not included (the app finds it next to `TeleRO.exe`, in PATH or in the usual places).
 - Remembers your window position and size, volume and last channel.
 - Optional check that hides channels that no longer work.
-- **Unofficial channels are hidden by default.** Some entries in the public lists are unofficial restreams of paid channels that go through a site antivirus software flags as unwanted. An optional switch in *Settings* shows them (marked with a warning), at your own risk.
+- **TV Guide (EPG) for Romania**: see what is on now and up next right in the channel list and under the player, open the full 24-hour schedule, or record until the current show ends.
+- **Subtitles, audio track & video quality selectors** for HLS streams that provide multiple tracks or resolutions.
+- **Unofficial channels & custom streams.** Unofficial restreams are hidden by default and moved to their own *⚠ Neoficial* tab when enabled in *Settings*, where you can also paste your own stream links or M3U playlists locally.
 - **Updates from inside the app**: when a new release appears here, a banner offers to install it (downloads `TeleRO.exe`, verifies its SHA-256, replaces the old file and restarts). Nothing is installed without your click, and the automatic check can be turned off.
 
 ## Screenshots
@@ -45,6 +47,7 @@ The executable is not code-signed, it runs a small local server and it finds its
 
 ## Version history
 
+- **1.13.0** TV Guide (EPG) for Romania (now/next in the list and under the player, 24h schedule modal, and "Record current show" auto-stop); subtitles, audio language and video quality selectors for HLS streams; support for M3U `http-referrer` and `http-user-agent` headers (in proxy, channel check, recording and VLC); clearer error messages; automatic grouping of duplicate sources with fallback; separate *⚠ Neoficial* tab with "Add my channel" for local stream links / M3U lists.
 - **1.12.1** A separate Settings window (general, channels, updates, recording); About keeps only the version, the changelog and the shortcuts.
 - **1.12** Unofficial channels (restreams through rundle.tv, about 50 in Romania) are hidden by default; an optional, confirmed switch (in Settings since 1.12.1) shows them again, marked "⚠ neoficial". Favorites and recent items of those channels are kept while the switch is off.
 - **1.11** Update from inside the app (banner, SHA-256 check, replaces the exe and restarts; only on your click). The Edge "Translate page" bubble no longer appears.
